@@ -1,6 +1,6 @@
 # Metadata
 
-Les métadonnées sont utilisé pour aider notre solution à dessiner la visualisation de minière adapté aux jeux de données. Il faudra donc réaliser un fichier métadonnées par jeu de données. Néanmoins, si un jeu de données et semblable à un autre, on pourrait envisager de réaliser un fichier métadonnées pour un ensemble de données.
+Les métadonnées sont utilisées pour aider notre solution à dessiner la visualisation de manière adapté pour chaque jeu de données. Il faudra donc réaliser un fichier métadonnées par donnée. Néanmoins, si un jeu de données et semblable à un autre, on pourrait envisager de réaliser un fichier métadonnées pour un ensemble de données.
 
 Voici comment est structuré un fichier métadonnées : 
 
