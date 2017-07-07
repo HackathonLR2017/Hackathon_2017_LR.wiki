@@ -1,5 +1,3 @@
-# Architecture du projet
-
 Le projet est constitué de deux parties : une partie pour la génération aléatoire de visualisation et une partie visualisation de données pour un jeu de données spécifiques. Ces deux parties suivent une architecture de type MVC : Modèle-vue-contrôleur. 
 * La partie vue correspond à tous ce qui est visible par l'utilisateur. 
 * Le modèle est en interaction directe avec les données c'est à dire que c'est lui qui ira chercher les données, les modifier, les créer, les supprimer. C'est ainsi que l'on récupérera les données avant de les afficher dans la visualisation des données. 
