@@ -1,4 +1,3 @@
-# Bien utiliser git
 ## Git branch
 Personne ne développera sur le projet principal. Lorsque vous voudrez développer une nouvelle fonctionnalité, il faudra créer une nouvelle branche et développer sur celle-ci. 
 
